@@ -1,0 +1,120 @@
+Privacy Policy
+Ostora Go – Park & Reserve
+Effective Date: February 2026
+1. Introduction
+Welcome to Ostora Go (“we,” “our,” or “us”).
+Ostora Go is a peer-to-peer parking marketplace that connects parking space providers with drivers seeking parking worldwide.
+This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and related services.
+By using Ostora Go, you agree to the practices described in this policy.
+2. Information We Collect
+We collect the following categories of information:
+A. Personal Information
+Full name
+Email address
+Phone number
+Date of birth (18+ verification)
+Profile photo
+Address (optional)
+Government ID (if submitted for verification)
+B. Vehicle Information
+License plate number
+Vehicle make/model/color
+Vehicle photo (with visible plate)
+C. Location Data
+GPS location (real-time for search/navigation)
+Parking space coordinates
+IP address
+D. Payment Information
+Credit/Debit card details (processed via third-party gateways)
+Paypal details 
+Transaction history
+⚠️ We do NOT store full card numbers. All payments are tokenized and processed through PCI-DSS compliant providers.
+E. Usage & Technical Data
+Device type
+Operating system
+App version
+Crash logs
+Interaction data
+Booking history
+Search queries
+F. Communication Data
+In-app chat messages
+Support tickets
+Email communications
+3. How We Use Your Information
+We use collected data to:
+Facilitate parking bookings
+Process payments and commissions
+Provide escrow protection
+Enable communication between users
+Verify identity and prevent fraud
+Send booking confirmations and reminders
+Improve app functionality
+Provide customer support
+Comply with legal obligations
+Send marketing messages (only with consent)
+4. How We Share Information
+We may share information with:
+A. Other Users
+Limited booking-related information:
+First name
+Profile rating
+Vehicle details
+Booking timing
+B. Service Providers
+Payment processors (Stripe, PayPal, JazzCash, EasyPaisa)
+Cloud hosting providers (AWS, Google Cloud, Azure)
+Analytics services
+SMS & email service providers
+Map services (Google Maps API / Mapbox)
+C. Legal Authorities
+When required by law, court order, or to prevent fraud or illegal activity.
+🚫 We do NOT sell your personal data to third parties.
+5. International Data Transfers
+Because Ostora Go operates worldwide, your data may be stored and processed in countries outside your residence. We ensure appropriate safeguards for international data transfers in compliance with GDPR and applicable laws.
+6. Data Retention
+We retain data as follows:
+Active accounts: While account remains active
+Deleted accounts: Most data removed within 30 days
+Financial records: Retained for up to 7 years (legal requirement)
+Chat messages: Deleted 90 days after booking completion
+Listing photos: Deleted upon listing removal or 1 year of inactivity
+7. Data Security
+We implement industry-standard security measures:
+TLS 1.3 encryption
+AES-256 encryption at rest
+Tokenized payments
+JWT authentication
+Two-factor authentication (optional)
+Role-based access control
+Regular security audits
+Despite strong protections, no system is 100% secure.
+8. Your Rights
+Depending on your location (GDPR, CCPA, etc.), you may:
+Access your personal data
+Correct inaccurate information
+Request deletion of your data
+Request data portability
+Withdraw marketing consent
+Restrict or object to processing
+To exercise these rights, contact:
+📧 support@ostorago.com
+9. Cookies & Tracking Technologies
+We may use:
+Analytics tracking tools
+Crash reporting services
+Performance monitoring tools
+You may disable certain tracking through your device settings.
+10. Age Restriction
+Ostora Go is strictly for users aged 18 years or older.
+We do not knowingly collect data from minors.
+11. Third-Party Links
+The app may contain links to third-party services. We are not responsible for their privacy practices.
+12. Changes to This Policy
+We may update this Privacy Policy periodically. Users will be notified of material changes via app notification or email.
+Continued use of the app after updates constitutes acceptance of the revised policy.
+13. Contact Us
+If you have questions about this Privacy Policy:
+Ostora Go – Park & Reserve
+Email: contact@ostora.eu
+Website: www.ostorago.com
